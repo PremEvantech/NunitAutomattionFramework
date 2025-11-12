@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TestCases>
+	<TestCase/>
+	<TestCaseId/>
+	<TestData/>
+
+	<TestCase>
+		<TestCaseId>TC001</TestCaseId>
+		<TestData>Verifying Heading</TestData>
+	</TestCase>
+
+	<TestCase>
+		<TestCaseId>TC002</TestCaseId>
+		<TestData>Filling Form for Contact Page</TestData>
+	</TestCase>
+</TestCases>

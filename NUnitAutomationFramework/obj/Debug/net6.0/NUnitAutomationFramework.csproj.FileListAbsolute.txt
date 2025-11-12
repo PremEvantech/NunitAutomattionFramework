@@ -1,0 +1,6 @@
+C:\Users\Administrator\Nunitframework\NUnitAutomationFramework\obj\Debug\net6.0\NUnitAutomationFramework.csproj.AssemblyReference.cache
+C:\Users\Administrator\Nunitframework\NUnitAutomationFramework\obj\Debug\net6.0\NUnitAutomationFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Nunitframework\NUnitAutomationFramework\obj\Debug\net6.0\NUnitAutomationFramework.AssemblyInfoInputs.cache
+C:\Users\Administrator\Nunitframework\NUnitAutomationFramework\obj\Debug\net6.0\NUnitAutomationFramework.AssemblyInfo.cs
+C:\Users\Administrator\Nunitframework\NUnitAutomationFramework\obj\Debug\net6.0\NUnitAutomationFramework.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Nunitframework\NUnitAutomationFramework\obj\Debug\net6.0\NUnitAutomationFramework.sourcelink.json

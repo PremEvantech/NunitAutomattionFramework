@@ -1,0 +1,71 @@
+# ===============================
+# Java + Maven + TestNG + Jenkins
+# ===============================
+
+# Maven target directory
+target/
+
+# Build logs and reports
+*.log
+logs/
+test-output/
+allure-results/
+allure-report/
+surefire-reports/
+extent-reports/
+reports/
+
+# Eclipse / IntelliJ / VSCode project files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary / cache files
+*.tmp
+*.swp
+*.bak
+*.old
+~$*
+*.cache
+*.out
+
+# Compiled class files
+*.class
+
+# Test data / screenshots
+screenshots/
+output/
+*.png
+*.jpeg
+*.jpg
+
+# Jenkins workspace temp files
+workspace/
+.builds/
+*.binlog
+
+# Environment / secrets
+.env
+*.key
+*.pem
+*.p12
+
+# Dependency folders (if any)
+node_modules/
+
+# Python cache (if you use helper scripts)
+__pycache__/
+*.pyc
+
+# Optional local configuration
+local.properties
